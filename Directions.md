@@ -1,15 +1,17 @@
+# Phase 1 - Core Functionality For Initial Release
 **Basic Rules**													
 													
 To start the game, each player draws 10 White Cards. [[CAH-0001: [Requirement] Each Player Shall Draw N White Cards](https://github.com/TeamHaircut/CAH/issues/1)]													
 One randomly chosen player begins as the Card Czar [[CAH-0003: [Requirement] One Player Shall be the Card Czar]](https://github.com/TeamHaircut/CAH/issues/2) and plays a Black Card[[CAH-0004: [Requirement] Card Czar Shall Play Black Card]](https://github.com/TeamHaircut/CAH/issues/3).  The Card Czar reads the question or fill-in-the-blank phrase on the Black Card out loud.													
 													
-Everyone else answers the question or fills in the blank by passing one White Card, face down, to the Card Czar.  													
+Everyone else answers the question or fills in the blank by passing one White Card, face down, to the Card Czar [[CAH-0006: [Requirement] Card Czar Shall Recieve White Cards Anonymously]](https://github.com/TeamHaircut/CAH/issues/4).  													
 													
 The Card Czar shuffles all of the answers and shares each card combination with the group.  For full effect, the Card Czar should usually re-read the Black Card before presenting each answer.													
 The Card Czar then picks a favorite, and whoever played that answer keeps the Black as one Awesome Point.													
 													
 After the round, a new player becomes the Card Czar, and everyone draws back up to ten White Cards.													
-													
+
+# Phase 2													
 **Pick 2**												
 													
 Some cards say PICK2 on the bottom.  													
