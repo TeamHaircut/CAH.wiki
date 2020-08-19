@@ -28,32 +28,34 @@ If you win, you keep your point.  If you lose, whoever won the round gets the po
 **House Rules**													
 													
 Cards Against Humanity is meant to be remixed.  Here are some of our favorite ways to pimp out the rules: 													
+
+* **Happy Ending:**
+        When you're ready to stop playing, play the "Make a Haiku" Black Card to end the game.  This is the official ceremonial ending of a good game of Cards Against Humanity, and this card should be reserved for the end.  												
+	(Note: Haikus don't need to follow the 5-7-5 form.  They just have to be read dramatically.)												
 													
-**Happy Ending:**												
-When you're ready to stop playing, play the "Make a Haiku" Black Card to end the game.  This is the official ceremonial ending of a good game of Cards Against Humanity, and this card should be reserved for the end.  												
-(Note: Haikus don't need to follow the 5-7-5 form.  They just have to be read dramatically.)												
+* **Rebooting the Universe:**
+	At any time, players may trade in an Awesome Point to return as many White Cards as they'd like to the deck and draw back up to ten.												
 													
-**Rebooting the Universe:**											
-At any time, players may trade in an Awesome Point to return as many White Cards as they'd like to the deck and draw back up to ten.												
+* **Packing Heat:**
+	For Pick 2s, all players draw an extra card before playing the hand to open up more options.												
 													
-**Packing Heat:**												
-For Pick 2s, all players draw an extra card before playing the hand to open up more options.												
+* **Rando Cardrissian:**
+	Every round, pick one random White Card from the pile and place it into play.  This card belongs to an imaginary player named Rando Cardrissian, and if he wins the game, all players go home in a state of everlasting shame.												
 													
-**Rando Cardrissian:**												
-Every round, pick one random White Card from the pile and place it into play.  This card belongs to an imaginary player named Rando Cardrissian, and if he wins the game, all players go home in a state of everlasting shame.												
+* **God is Dead:**
+	Play without a Card Czar.  Each player picks his or her favorite card each round.  The card with the most votes wins the round.												
 													
-**God is Dead:** 												
-Play without a Card Czar.  Each player picks his or her favorite card each round.  The card with the most votes wins the round.												
+* **Survival of the Fittest:**
+	After everyone has answered the question, players take turns eliminating one card each.  The last remaining card is declared the funniest.												
 													
-**Survival of the Fittest:**												
-After everyone has answered the question, players take turns eliminating one card each.  The last remaining card is declared the funniest.												
+* **Serious Business:**
+	Instead of picking a favorite card each round, the Card Czar ranks the top three in order.  The best card gets 3 Awesome Points, the second-best gets 2, and third gets 1.  												
+	Keep a running tally of the score, and at the end of the game, the winner is declared the funniest, mathematically speaking.												
 													
-**Serious Business:**												
-Instead of picking a favorite card each round, the Card Czar ranks the top three in order.  The best card gets 3 Awesome Points, the second-best gets 2, and third gets 1.  												
-Keep a running tally of the score, and at the end of the game, the winner is declared the funniest, mathematically speaking.												
+* **Never Have I Ever:**
+	At any time, players may discard cards that they don't understand, but they must confess their ignorance to the group and suffer the resulting humiliation.												
 													
-**Never Have I Ever:**												
-At any time, players may discard cards that they don't understand, but they must confess their ignorance to the group and suffer the resulting humiliation.												
+											
 													
 **Draw 2, Pick 3**													
 													
@@ -68,3 +70,5 @@ If the Card Czar has lobster claws for hands, you can use paperclips to secure t
 Custom cards are stupid White and Black cards that players can make-up to add to your game.													
 													
 Some cards in the expansion decks have the option of specifying the Card Czar's or White Card player's first and last name and/or year of birth.													
+
+***
