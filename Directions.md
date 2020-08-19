@@ -9,7 +9,7 @@ Everyone else answers the question or fills in the blank by passing one White Ca
 The Card Czar shuffles all of the answers and shares each card combination with the group [[CAH-0008: [Requirement] Card Czar Shall Randomly Share Cards with Group]](https://github.com/TeamHaircut/CAH/issues/5).  For full effect, the Card Czar should usually re-read the Black Card before presenting each answer[[CAH-0010: [Requirement] Card Czar Shall Present Over Real-Time-Communication]](https://github.com/TeamHaircut/CAH/issues/6).													
 The Card Czar then picks a favorite, and whoever played that answer keeps the Black as one Awesome Point [[CAH-0011: [Requirement] Card Czar Shall Pick a Winner]](https://github.com/TeamHaircut/CAH/issues/7).													
 													
-After the round, a new player becomes the Card Czar, and everyone draws back up to ten White Cards [[CAH-0001]](https://github.com/TeamHaircut/CAH/issues/1).													
+After the round, a new player becomes the Card Czar [[CAH-0003]](https://github.com/TeamHaircut/CAH/issues/2), and everyone draws back up to ten White Cards [[CAH-0001]](https://github.com/TeamHaircut/CAH/issues/1).													
 
 # Phase 2													
 **Pick 2**												
