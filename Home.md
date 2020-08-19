@@ -1,5 +1,8 @@
 Welcome to the CAH wiki!
 
+**[Added GameStates.pdf](https://github.com/TeamHaircut/CAH/blob/master/docs/GameStates.pdf)**
+GameStates.pdf illustrates the changes in game state over the course of a hand being played by three players in CAH.  
+
 **[Added Task, Requirement, and EPIC Issue Template](https://github.com/TeamHaircut/CAH/wiki/%5BTEMPLATE%5D-CAH-XXXX:-%5BTask-OR-Requirement-OR-EPIC%5D-Title)**
 Used to document tasks, requirements, and large issues.  A task is any non-coding related task, such as updating documentation, and testing.  Requirements drive development, and define bugs, new features, and improvements.  An EPIC issue is a large task that will need to be broken down into smaller more manageable pieces before implementing.  
 
