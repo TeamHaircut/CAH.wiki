@@ -1,6 +1,6 @@
 **Issue Type:** BUG
 
-**Description:** [Helps the developer understand the bug, and concisely describes the problem encountered.  
+**Description:** [Helps the developer understand the bug, and concisely describes the problem encountered.]  
 
 
 
