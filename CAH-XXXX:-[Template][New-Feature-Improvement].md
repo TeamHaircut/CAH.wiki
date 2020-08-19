@@ -1,6 +1,6 @@
-**Name:** [Name of new feature]
+**Name:** [Name of new feature/improvement]
 
-**Description:** [Describes what the new feature will do]
+**Description:** [Describes what the new feature/improvement will do]
 
 **Purpose:** [Task or action the user wants to accomplish]
 
