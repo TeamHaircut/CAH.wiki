@@ -1,1 +1,24 @@
 Welcome to the CAH wiki!
+
+**Added Task, Requirements, and EPIC Issue Template:**
+Used to document tasks, requirements, and large issues.  A task is any non-coding related task, such as updating documentation, and testing.  Requirements drive development, and define bugs, new features, and improvements.  An EPIC issue is a large task that will need to be broken down into smaller more manageable pieces before implementing.  
+
+**Added Improvement Issue Templates:**
+Used to document software improvements.  An improvement is a capability that improves upon an already existing capability.  Improvements are added to the application continuously via sprints.  Highest priority improvements are added first.
+
+**Added New Feature Issue Template:**
+Used to document new software features.  A new feature is a completely new capability of the software that did not exist in the previous code base.  New features are added to the application continuously via sprints.  Highest priority features are added first.
+
+**Added Bug Issue Template:**
+Used to document bugs found in the software. A bug is code that is not working correctly or as intended.  Bugs are evaluated and fixed continuously over sprints.  Highest priority bugs are fixed first.
+
+**Added Directions wiki:**
+Describes some business logic of the game.  Drives core functionality, and provides the initial feature requirements for application.
+
+
+
+
+
+
+
+
