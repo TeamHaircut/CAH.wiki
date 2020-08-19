@@ -11,7 +11,7 @@ The Card Czar then picks a favorite, and whoever played that answer keeps the Bl
 													
 After the round, a new player becomes the Card Czar, and everyone draws back up to ten White Cards.													
 													
-**Pick 2	**												
+**Pick 2**												
 													
 Some cards say PICK2 on the bottom.  													
 													
@@ -33,7 +33,7 @@ Cards Against Humanity is meant to be remixed.  Here are some of our favorite wa
 	When you're ready to stop playing, play the "Make a Haiku" Black Card to end the game.  This is the official ceremonial ending of a good game of Cards Against Humanity, and this card should be reserved for the end.  												
 	(Note: Haikus don't need to follow the 5-7-5 form.  They just have to be read dramatically.)												
 													
-	**Rebooting the Universe:	**											
+	**Rebooting the Universe:**											
 	At any time, players may trade in an Awesome Point to return as many White Cards as they'd like to the deck and draw back up to ten.												
 													
 	**Packing Heat:**												
@@ -48,7 +48,7 @@ Cards Against Humanity is meant to be remixed.  Here are some of our favorite wa
 	**Survival of the Fittest:**												
 	After everyone has answered the question, players take turns eliminating one card each.  The last remaining card is declared the funniest.												
 													
-	**Serious Business: **												
+	**Serious Business:**												
 	Instead of picking a favorite card each round, the Card Czar ranks the top three in order.  The best card gets 3 Awesome Points, the second-best gets 2, and third gets 1.  												
 	Keep a running tally of the score, and at the end of the game, the winner is declared the funniest, mathematically speaking.												
 													
