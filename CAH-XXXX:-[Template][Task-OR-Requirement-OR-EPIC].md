@@ -1,7 +1,7 @@
-Description:
+Description: [High level description that highlights the need for a software change]
 
-Notes:
+Notes: [Any additional notes driving the software change]
 
-Related Documentation or Issues:
+Related Documentation or Issues:  [Links to related documents or backlogged issues]
 
-Verion/Commit:
+Version/Commit: [Versions impacted]
