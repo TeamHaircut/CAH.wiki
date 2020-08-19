@@ -6,7 +6,7 @@ One randomly chosen player begins as the Card Czar [[CAH-0003: [Requirement] One
 													
 Everyone else answers the question or fills in the blank by passing one White Card, face down, to the Card Czar [[CAH-0006: [Requirement] Card Czar Shall Recieve White Cards Anonymously]](https://github.com/TeamHaircut/CAH/issues/4).  													
 													
-The Card Czar shuffles all of the answers and shares each card combination with the group [[CAH-0008: [Requirement] Card Czar Shall Randomly Share Cards with Group]](https://github.com/TeamHaircut/CAH/issues/5).  For full effect, the Card Czar should usually re-read the Black Card before presenting each answer.													
+The Card Czar shuffles all of the answers and shares each card combination with the group [[CAH-0008: [Requirement] Card Czar Shall Randomly Share Cards with Group]](https://github.com/TeamHaircut/CAH/issues/5).  For full effect, the Card Czar should usually re-read the Black Card before presenting each answer[[CAH-0010: [Requirement] Card Czar Shall Present Over Real-Time-Communication]](https://github.com/TeamHaircut/CAH/issues/6).													
 The Card Czar then picks a favorite, and whoever played that answer keeps the Black as one Awesome Point.													
 													
 After the round, a new player becomes the Card Czar, and everyone draws back up to ten White Cards.													
