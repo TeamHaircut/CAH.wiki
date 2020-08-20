@@ -1,4 +1,4 @@
-Welcome to the CAH wiki!
+Welcome to the CAH wiki!  Links to the latest project developments are found here.
 > "Weeks of coding can save you hours of planning" 
 
 Added **[MEAN Web Development.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/MEAN%20Web%20Development.pdf)**
