@@ -15,7 +15,7 @@ Used to document software improvements.  An improvement is a capability that imp
 **[Added New Feature Issue Template:](https://github.com/TeamHaircut/CAH/wiki/%5BTEMPLATE%5D-CAH-XXXX:-%5BNew-Feature-OR-Improvement%5D-Title)**
 Used to document new software features.  A new feature is a completely new capability of the software that did not exist in the previous code base.  New features are added to the application continuously via sprints.  Highest priority features are added first.
 
-**[Added Bug Issue Template:](https://github.com/TeamHaircut/CAH/wiki/%5BTEMPLATE%5D-CAH-XXXX:-%5BBUG%5D-Title)**
+**[Added Bug Issue Template](https://github.com/TeamHaircut/CAH/issues/new?assignees=&labels=&template=bug_report.md&title=CAH-XXXX%3A+%5BBUG%5D+Title)**
 Used to document bugs found in the software. A bug is code that is not working correctly or as intended.  Bugs are evaluated and fixed continuously over sprints.  Highest priority bugs are fixed first.
 
 **[Added Directions wiki:](https://github.com/TeamHaircut/CAH/wiki/Directions)**
