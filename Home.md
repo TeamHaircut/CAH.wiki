@@ -26,7 +26,7 @@ Used to document new software features.  A new feature is a completely new capab
 Used to document bugs found in the software. A bug is code that is not working correctly or as intended.  Bugs are evaluated and fixed continuously over sprints.  Highest priority bugs are fixed first.
 
 **[Directions wiki:](https://github.com/TeamHaircut/CAH/wiki/Directions)**
-Describes some business logic of the game.  Drives core functionality, and provides the initial feature requirements for application.
+Pulled from the database spreadsheet.  Describes some business logic of the game.  Drives core functionality, and provides the initial feature requirements for application.
 
 
 
