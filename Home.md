@@ -1,4 +1,5 @@
 Welcome to the CAH wiki!
+> "Weeks of coding can save you hours of planning" 
 
 Added **[MEAN Web Development.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/MEAN%20Web%20Development.pdf)**
 Good reference for real-time web application development using JavaScript. Works best if downloaded off github.  Chapters 1, 2, 3, 7 and 9 are a good start.  Click [here](https://www.w3schools.com/js/default.asp) for a JavaScript Tutorial.  
