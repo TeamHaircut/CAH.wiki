@@ -1,7 +1,7 @@
 Welcome to the CAH wiki!
 
 Added **[MEAN Web Development.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/MEAN%20Web%20Development.pdf)**
-Good reference for real-time web application development using JavaScript. Works best if downloaded off github.  Chapters 1, 2, 3, 7 and 9 are a good start.  Click [here](https://github.com/TeamHaircut/CAH/wiki) for a JavaScript Tutorial.  
+Good reference for real-time web application development using JavaScript. Works best if downloaded off github.  Chapters 1, 2, 3, 7 and 9 are a good start.  Click [here](https://www.w3schools.com/js/default.asp) for a JavaScript Tutorial.  
 
 Added **[GameStates.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/GameStates.pdf)**
 GameStates.pdf illustrates the changes in game state over the course of a hand being played by three players in CAH.  
