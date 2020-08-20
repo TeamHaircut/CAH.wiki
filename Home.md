@@ -12,7 +12,7 @@ Used to document tasks, requirements, and large issues.  A task is any non-codin
 Added **[Improvement Issue Templates:](https://github.com/TeamHaircut/CAH/wiki/%5BTEMPLATE%5D-CAH-XXXX:-%5BNew-Feature-OR-Improvement%5D-Title)**
 Used to document software improvements.  An improvement is a capability that improves upon an already existing capability.  Improvements are added to the application continuously via sprints.  Highest priority improvements are added first.
 
-Added **[New Feature Issue Template:](https://github.com/TeamHaircut/CAH/wiki/%5BTEMPLATE%5D-CAH-XXXX:-%5BNew-Feature-OR-Improvement%5D-Title)**
+Added **[New Feature Issue Template:](https://github.com/TeamHaircut/CAH/issues/new?assignees=&labels=&template=feature_request.md&title=CAH-XXXX%3A+%5BNEW+FEATURE%5D+Title)**
 Used to document new software features.  A new feature is a completely new capability of the software that did not exist in the previous code base.  New features are added to the application continuously via sprints.  Highest priority features are added first.
 
 Added **[Bug Issue Template:](https://github.com/TeamHaircut/CAH/issues/new?assignees=&labels=&template=bug_report.md&title=CAH-XXXX%3A+%5BBUG%5D+Title)**
