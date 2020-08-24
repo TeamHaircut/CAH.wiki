@@ -1,6 +1,9 @@
 Welcome to the CAH wiki!  Links to the latest project developments are found here.
 > "Weeks of coding can save you hours of planning" 
 
+**[Development Environment Setup.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/Development%20Environment%20Setup.pdf)**
+Resource that helps contributors setup their local development and test environments.  It covers installation of GitHub Desktop, and NodeJS.
+
 **[Software Architecture.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/Software%20Architecture.pdf)**
 MySQL, Express, Angular, and NodeJS make up the development stack that will be used for the development of CAH.  The project will also utilize the MVC design pattern and two-way data binding.         
 
