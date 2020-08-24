@@ -1,6 +1,9 @@
 Welcome to the CAH wiki!  Links to the latest project developments are found here.
 > "Weeks of coding can save you hours of planning" 
 
+**[Software Architecture.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/Software%20Architecture.pdf)**
+MySQL, Express, Angular, and NodeJS make up the development stack that will be used for the development of CAH.  The project will also utilize the MVC design pattern and two-way data binding.         
+
 **[MEAN Web Development.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/MEAN%20Web%20Development.pdf)**
 Good reference for real-time web application development using JavaScript. Works best if downloaded off github.  Chapters 1, 2, 3, 7 and 9 are a good start.  Click [here](https://www.w3schools.com/js/default.asp) for a JavaScript Tutorial.  
 
