@@ -5,7 +5,7 @@ During the sprint planning process developers will be assigned open issues from 
 This guide assumes you are working on issue ABC-1234<br />  
 
 * Step 1: Log into the remote server using WinSCP, you will need the host name, port number, and your server username and password. (These will be provided to you)<br />
-* Step 2: Launch Putty session (press ctrl + p).  PuTTY brings up a terminal window that you will use to issue commands interact with the remote server.<br />
+* Step 2: Launch Putty session (press **ctrl + p**).  PuTTY brings up a terminal window that you will use to issue commands interact with the remote server.<br />
 * Step 3: Enter your password in terminal that pops up (same password you used for WinSCP)<br />
 * Step 4: Type '**cd**' to change to you home directory.  Note: execute **commands** by pressing enter.<br />
 * Step 5: Type '**cd CAH**' to enter the CAH directory<br />
