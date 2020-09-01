@@ -14,7 +14,7 @@ This guide assumes you are working on issue ABC-1234<br />
 * Step 8: Edit the code.  Use step 8 to edit files necessary to implement and close the issue.  Working files can be downloaded off the server using WinSCP.  This allows you to edit the file in a Windows environment.  After making edits to the files you can upload the updated files back onto the server.<br />
 * Step 9: Type '**git add .**' to stage the updated files for github.  This lets version control know which files are ready for the central repo.<br />
 * Step 10: Type '**git commit -m "ABC-1234"**' to commit changes to branch.  This bundles all the changes for version control.<br />
-* Step 11: Type '**git push -u origin ABC-1234**' to push changes to github.  This pushes the changes to the feature branch on the central repo.<br />
+* Step 11: Type '**git push -u origin ABC-1234**' to push changes to github.  When prompted input your github username, and password.  This command pushes the changes to the feature branch on the central repo.<br />
 
 Step 11 will generate a pull request.  Pull requests will notify the repo owner that changes are ready to be reviewed on the central ABC-1234 branch.  The repo owner will then review the code changes, and either accept the changes or request rework from the developer.
 If rework is required the developer may need to repeat steps 8-11, otherwise the repo owner will merge the development branch into the master branch, and close the issue.<br />
