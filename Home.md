@@ -1,6 +1,8 @@
 Welcome to the CAH wiki!  Links to the latest project developments are found here.
 > "Weeks of coding can save you hours of planning" 
 
+[Developer WorkFlow](https://github.com/TeamHaircut/CAH/wiki/Developer-WorkFlow):  Developers will use this guide to work backlog issues, and implement changes to the code.
+
 A development environment has been setup on a remote server.  This means contributors will need to install SFTP Clients like WinSCP and PuTTY in order to access the environment.  The following links will guide you through the WinSCP installation, and its common tasks.
 * Installation: https://winscp.net/eng/docs/guide_install<br />
 * Connecting: https://winscp.net/eng/docs/guide_connect<br />
