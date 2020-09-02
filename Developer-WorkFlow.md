@@ -22,6 +22,6 @@ Step 13 will generate a pull request.  Pull requests will notify the repo owner 
 If rework is required the developer may need to repeat steps 7-13, otherwise the repo owner will merge the development branch into the master branch, and close the issue.<br />
 
 Once the issue is closed, the developer can delete their local development branch.  To do this follow steps 14-16.<br />
-* Step 14: Type 'git checkout master' to switch back to the master branch<br />
-* Step 15: Type "git pull origin master" to pull in the latest code from the repository<br />
-* Step 16: Type "git branch -D ABC-1234" to delete the development branch<br />
+* Step 14: Type '**git checkout master**' to switch back to the master branch<br />
+* Step 15: Type "**git pull origin master**" to pull in the latest code from the repository<br />
+* Step 16: Type "**git branch -D ABC-1234**" to delete the development branch<br />
