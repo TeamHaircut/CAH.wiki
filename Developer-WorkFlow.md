@@ -10,16 +10,18 @@ This guide assumes you are working on issue ABC-1234<br />
 * Step 4: Type '**cd**' to change to you home directory.  Note: execute **commands** by pressing enter.<br />
 * Step 5: Type '**cd CAH**' to enter the CAH directory<br />
 * Step 6: Type '**git pull origin master**' to pull latest code into your CAH directory.  This ensures you are developing off the latest version of the code.<br />
-* Step 7: Type '**git checkout -b ABC-1234**' to switch to the ABC-1234 development branch.  This will create the branch local to your home git repository if the branch does not already exist.<br />
-* Step 8: Edit the code.  Use step 8 to edit files necessary to implement and close the issue.  Working files can be downloaded off the server using WinSCP.  This allows you to edit the file in a Windows environment.  After making edits to the files you can upload the updated files back onto the server.<br />
-* Step 9: Type '**git add .**' to stage the updated files for github.  This lets version control know which files are ready for the central repo.<br />
-* Step 10: Type '**git commit -m "ABC-1234"**' to commit changes to branch.  This bundles all the changes for version control.<br />
-* Step 11: Type '**git push -u origin ABC-1234**' to push changes to github.  When prompted input your github username, and password.  This command pushes the changes to the feature branch on the central repo.<br />
+* Step 7: Type '**configTestEnv**' to configure your test environment.  Each contributor will develop on a different port.  This command configures your application to your developer port.
+* Step 8: Type '**git checkout -b ABC-1234**' to switch to the ABC-1234 development branch.  This will create the branch local to your home git repository if the branch does not already exist.<br />
+* Step 9: Edit the code.  Use step 8 to edit files necessary to implement and close the issue.  Working files can be downloaded off the server using WinSCP.  This allows you to edit the file in a Windows environment.  After making edits to the files you can upload the updated files back onto the server.<br />
+* Step 10: Type '**checkFiles**' to run a quality control script that automatically checks project files for any issues
+* Step 11: Type '**git add .**' to stage the updated files for github.  This lets version control know which files are ready for the central repo.<br />
+* Step 12: Type '**git commit -m "ABC-1234"**' to commit changes to branch.  This bundles all the changes for version control.<br />
+* Step 13: Type '**git push -u origin ABC-1234**' to push changes to github.  When prompted input your github username, and password.  This command pushes the changes to the feature branch on the central repo.<br />
 
-Step 11 will generate a pull request.  Pull requests will notify the repo owner that changes are ready to be reviewed on the central ABC-1234 branch.  The repo owner will then review the code changes, and either accept the changes or request rework from the developer.
-If rework is required the developer may need to repeat steps 8-11, otherwise the repo owner will merge the development branch into the master branch, and close the issue.<br />
+Step 13 will generate a pull request.  Pull requests will notify the repo owner that changes are ready to be reviewed on the central ABC-1234 branch.  The repo owner will then review the code changes, and either accept the changes or request rework from the developer.
+If rework is required the developer may need to repeat steps 7-13, otherwise the repo owner will merge the development branch into the master branch, and close the issue.<br />
 
-Once the issue is closed, the developer can delete their local development branch.  To do this follow steps 12-14.<br />
-* Step 12: Type 'git checkout master' to switch back to the master branch<br />
-* Step 13: Type "git pull origin master" to pull in the latest code from the repository<br />
-* Step 14: Type "git branch -D ABC-1234" to delete the development branch<br />
+Once the issue is closed, the developer can delete their local development branch.  To do this follow steps 14-16.<br />
+* Step 14: Type 'git checkout master' to switch back to the master branch<br />
+* Step 15: Type "git pull origin master" to pull in the latest code from the repository<br />
+* Step 16: Type "git branch -D ABC-1234" to delete the development branch<br />
