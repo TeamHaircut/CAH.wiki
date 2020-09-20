@@ -1,18 +1,12 @@
 Welcome to the CAH wiki!  Links to the latest project developments are found here.
 > "Weeks of coding can save you hours of planning" 
 
-[Developer WorkFlow](https://github.com/TeamHaircut/CAH/wiki/Developer-WorkFlow):  Developers will use this guide to work backlog issues, and implement changes to the code.
+**[Developer WorkFlow](https://github.com/TeamHaircut/CAH/wiki/Developer-WorkFlow):**  Developers will use this guide to work backlog issues, and implement changes to the code.
 
-A development environment has been setup on a remote server.  This means contributors will need to install SFTP Clients like WinSCP and PuTTY in order to access the environment.  The following links will guide you through the WinSCP installation, and its common tasks.
-* Installation: https://winscp.net/eng/docs/guide_install<br />
-* Connecting: https://winscp.net/eng/docs/guide_connect<br />
-* Uploading files to remote server: https://winscp.net/eng/docs/guide_upload<br />
-* Downloading files off remote server: https://winscp.net/eng/docs/task_download<br />
-* Open session in PuTTY: https://winscp.net/eng/docs/guide_winscp_as_putty_session_manager<br />
-* Click [here](https://the.earth.li/~sgtatham/putty/0.74/puttydoc.txt) for PuTTY user guide
+**[Remote-Development-using-VS-Code-&-SSH](https://github.com/TeamHaircut/CAH/wiki/Remote-Development-using-VS-Code-&-SSH):**  A development environment has been setup on a remote server.  Use this guide to access the remote server.
 
-**[Development Environment Setup.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/Development%20Environment%20Setup.pdf)**
-Optional Resource that helps contributors setup a local Windows development and test environment.  It covers installation of GitHub Desktop, and NodeJS.  Note that the primary development environment will reside on a remote linux server.
+~**[Development Environment Setup.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/Development%20Environment%20Setup.pdf)**
+Optional Resource that helps contributors setup a local Windows development and test environment.  It covers installation of GitHub Desktop, and NodeJS.  Note that the primary development environment will reside on a remote linux server.~
 
 **[Software Architecture.pdf:](https://github.com/TeamHaircut/CAH/blob/master/docs/Software%20Architecture.pdf)**
 MySQL, Express, Angular, and NodeJS make up the development stack that will be used for the development of CAH.  The project will also utilize the MVC design pattern and two-way data binding.         
