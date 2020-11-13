@@ -18,7 +18,23 @@ Some cards say PICK2 on the bottom.
 													
 To answer these, each player plays two White Cards in combination.  Play them in the order that the Card Czar should read them - the order matters.													
 													
+If the Card Czar has lobster claws for hands, you can use paperclips to secure the cards in the right order.
+
+**Draw 2, Pick 3**													
+													
+Some cards say DRAW 2, PICK3 on the bottom.  													
+													
+To answer these, each player draws two White Cards first, then plays three White Cards in combination.  Play them in the order that the Card Czar should read them - the order matters.													
+													
 If the Card Czar has lobster claws for hands, you can use paperclips to secure the cards in the right order.													
+													
+**Custom Cards**													
+													
+Custom cards are stupid White and Black cards that players can make-up to add to your game.													
+													
+Some cards in the expansion decks have the option of specifying the Card Czar's or White Card player's first and last name and/or year of birth.
+
+# Phase 3													
 													
 **Gambling**													
 													
@@ -55,21 +71,5 @@ Cards Against Humanity is meant to be remixed.  Here are some of our favorite wa
 													
 * **Never Have I Ever:**
 	At any time, players may discard cards that they don't understand, but they must confess their ignorance to the group and suffer the resulting humiliation.												
-													
-											
-													
-**Draw 2, Pick 3**													
-													
-Some cards say DRAW 2, PICK3 on the bottom.  													
-													
-To answer these, each player draws two White Cards first, then plays three White Cards in combination.  Play them in the order that the Card Czar should read them - the order matters.													
-													
-If the Card Czar has lobster claws for hands, you can use paperclips to secure the cards in the right order.													
-													
-**Custom Cards**													
-													
-Custom cards are stupid White and Black cards that players can make-up to add to your game.													
-													
-Some cards in the expansion decks have the option of specifying the Card Czar's or White Card player's first and last name and/or year of birth.													
-
+																																																	
 ***
