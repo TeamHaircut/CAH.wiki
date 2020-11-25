@@ -38,7 +38,7 @@ Some cards in the expansion decks have the option of specifying the Card Czar's 
 													
 **Gambling**													
 													
-If a Black Card is played and you have more than one White Card that you think could win, you can bet one of your Awesome Points to play an additional White Card.[[CAH-0045: [Requirement] Users shall have the option to wager 1 awesome point]](https://github.com/TeamHaircut/CAH/issues/5)													
+If a Black Card is played and you have more than one White Card that you think could win, you can bet one of your Awesome Points to play an additional White Card.[[CAH-0045: [Requirement] Users shall have the option to wager 1 awesome point]](https://github.com/TeamHaircut/CAH/issues/90)													
 													
 If you win, you keep your point.  If you lose, whoever won the round gets the point you wagered.													
 													
