@@ -51,25 +51,25 @@ Cards Against Humanity is meant to be remixed.  Here are some of our favorite wa
 	(Note: Haikus don't need to follow the 5-7-5 form.  They just have to be read dramatically.)												
 													
 * **Rebooting the Universe:**
-	At any time, players may trade in an Awesome Point to return as many White Cards as they'd like to the deck and draw back up to ten.												
+	At any time, players may trade in an Awesome Point to return as many White Cards as they'd like to the deck and draw back up to ten. [[CAH-0047: [Requirement] Users shall have the option to trade an awesome point for new white cards]](https://github.com/TeamHaircut/CAH/issues/92)												
 													
 * **Packing Heat:**
-	For Pick 2s, all players draw an extra card before playing the hand to open up more options.												
+	For Pick 2s, all players draw an extra card before playing the hand to open up more options.[[CAH-0048: [Requirement] Users shall receive an extra white card for pick 2s]](https://github.com/TeamHaircut/CAH/issues/93)												
 													
 * **Rando Cardrissian:**
-	Every round, pick one random White Card from the pile and place it into play.  This card belongs to an imaginary player named Rando Cardrissian, and if he wins the game, all players go home in a state of everlasting shame.												
+	Every round, pick one random White Card from the pile and place it into play. [[CAH-0049: [Requirement] A white card from Rando shall be played every round.]](https://github.com/TeamHaircut/CAH/issues/94)  This card belongs to an imaginary player named Rando Cardrissian, and if he wins the game, all players go home in a state of everlasting shame.												
 													
 * **God is Dead:**
-	Play without a Card Czar.  Each player picks his or her favorite card each round.  The card with the most votes wins the round.												
+	Play without a Card Czar. [[CAH-0050: [Requirement] Users have the option to play without a card czar. Majority Wins.]](https://github.com/TeamHaircut/CAH/issues/96)  Each player picks his or her favorite card each round.  The card with the most votes wins the round.												
 													
 * **Survival of the Fittest:**
-	After everyone has answered the question, players take turns eliminating one card each.  The last remaining card is declared the funniest.												
+	After everyone has answered the question, players take turns eliminating one card each. [[CAH-0051: [Requirement] Users have the option to play without a card czar. Elimination.]](https://github.com/TeamHaircut/CAH/issues/97)  The last remaining card is declared the funniest.												
 													
 * **Serious Business:**
-	Instead of picking a favorite card each round, the Card Czar ranks the top three in order.  The best card gets 3 Awesome Points, the second-best gets 2, and third gets 1.  												
+	Instead of picking a favorite card each round, the Card Czar ranks the top three in order.  The best card gets 3 Awesome Points, the second-best gets 2, and third gets 1. [[CAH-0052: [Requirement] Card Czar has option to rank top three cards]](https://github.com/TeamHaircut/CAH/issues/98)  												
 	Keep a running tally of the score, and at the end of the game, the winner is declared the funniest, mathematically speaking.												
 													
 * **Never Have I Ever:**
-	At any time, players may discard cards that they don't understand, but they must confess their ignorance to the group and suffer the resulting humiliation.												
+	At any time, players may discard cards that they don't understand, but they must confess their ignorance to the group and suffer the resulting humiliation. [[CAH-0053: [Requirement] User shall have the option to trade white cards with deck ]](https://github.com/TeamHaircut/CAH/issues/99)												
 																																																	
 ***
