@@ -47,7 +47,7 @@ If you win, you keep your point.  If you lose, whoever won the round gets the po
 Cards Against Humanity is meant to be remixed.  Here are some of our favorite ways to pimp out the rules: 													
 
 * **Happy Ending:**
-        When you're ready to stop playing, play the "Make a Haiku" Black Card to end the game.  This is the official ceremonial ending of a good game of Cards Against Humanity, and this card should be reserved for the end.  												
+        When you're ready to stop playing, play the "Make a Haiku" Black Card to end the game.  This is the official ceremonial ending of a good game of Cards Against Humanity, and this card should be reserved for the end.[[CAH-0046: [Requirement] Card Czar shall have the option to play the "Make a Haiku" Black Card to end the game]](https://github.com/TeamHaircut/CAH/issues/91)  												
 	(Note: Haikus don't need to follow the 5-7-5 form.  They just have to be read dramatically.)												
 													
 * **Rebooting the Universe:**
